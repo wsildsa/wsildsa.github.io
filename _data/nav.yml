@@ -29,19 +29,6 @@ elements:
       url:
         default: updates
         en: updates
-  - group:
-    en: Voter Information
-    pages:
-    - page:
-        en: English
-        url:
-          default: voter-information
-          en: voter-information
-    - page:
-        en: Español
-        url:
-          default: es-voter-information
-          en: es-voter-information
   - page:
       en: Electoral
       url:
