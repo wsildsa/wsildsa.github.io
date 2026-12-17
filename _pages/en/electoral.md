@@ -24,6 +24,8 @@ Cassandra has been an active cadre member of the chapter for a while now, helpin
 
 We are excited to fight alongside Cassandra to help her achieve our overlapping goals of police reform, prioritizing community over corporate investment, and advocating to remove the Flock/ALPR cameras used to enforce a rights-shattering police state.
 
+{% include comp-button.html text="Donate to Cassandra's Campaign" link="https://secure.actblue.com/donate/cassandrabuildinghope" %}
+
 ## Rani Esposito for Ward 5 in Aurora, IL
 ![WSILDSA endorses Cassandra Echeverria for Ward 6 Alder in Aurora, ILL](assets/images/Rani_Blog.png)
 We are proud to endorse West Suburban IL Democratic Socialist of America member, Rani Esposito for the Ward 5 Alder seat in Aurora, Illinois.
@@ -31,6 +33,8 @@ We are proud to endorse West Suburban IL Democratic Socialist of America member,
 Rani has been a dedicated teacher for a few years now, throwing herself into different volunteer groups in the community to integrate and support the same people she was teaching during the day, making sure Aurora could provide help. Leaving open ends is simply not her. 
 
 We are exicted to fight alongside Rani to help her achieve our overlapping goals of ending all ALPR contracts in Aurora, passing legislation to support sustainable and affordable housing, and stopping Corporate pacs and their money by banning them from donating to Aurora political races.
+
+{% include comp-button.html text="Donate to Rani's Campaign" link="https://secure.actblue.com/donate/rani-esposito-1" %}
 
 # Overview of the WSIL DSA Endorsement Process
 Our members democratically decide on campaigns we endorse in each election cycles.
