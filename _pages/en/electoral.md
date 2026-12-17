@@ -17,25 +17,24 @@ We are excited to fight alongside Guillermo to achieve affordable sustainable ho
 {% include comp-button.html text="Visit Guillermo's Linktree" link="https://linktr.ee/Guillermoforaurora?utm_source=wsildsa_site" %}
 
 ## Cassandra Echeverria for Ward 6 Alder in Aurora, IL
-![WSILDSA endorses Cassandra Echeverria for Ward 6 Alder in Aurora, ILL](assets/images/Cass_Blog.png)
-We are proud to endorse West Suburban IL Democratic Socialist of America member, Cassandra Echeverria for the Ward 6 Alder seat in Aurora, Illinois.
+![WSILDSA endorses Cassandra Echeverria for Ward 6 Alder in Aurora, IL](/assets/images/Cass_Blog.png)
+We are proud to endorse West Suburban IL Democratic Socialist of America member Cassandra Echeverria for the Ward 6 Alder seat in Aurora, Illinois.
 
-Cassandra has been an active cadre member of the chapter, helping door knock for prior endorsed candidates, involving herself heavily in our political strategy building in Aurora, and has proven a fighter and strong leader. Cassandra has a history of reliability and being on the side of those who need help.
+Cassandra is an active cadre member of the chapter, helping door-knock for previously endorsed candidates, involving herself heavily in building and executing our political strategy in Aurora, and proving herself a fighter and strong leader. Cassandra is a reliable advocate for all those in need in our communities.
 
-We are excited to fight alongside Cassandra to help her achieve our overlapping goals of police reform, prioritizing community over corporate investment, and advocating to remove the Flock/ALPR cameras used to enforce a rights-shattering police state.
+We are excited to fight alongside Cassandra and help her achieve our overlapping goals of ending all Flock/ALPR contracts, kicking ICE out of our communities, and passing a new ethics ordinance to keep dark money out of the City of Lights!
 
-{% include comp-button.html text="Donate to Cassandra's Campaign" link="https://secure.actblue.com/donate/cassandrabuildinghope" %}
+{% include comp-button.html text="Donate to help elect Cass here" link="https://secure.actblue.com/donate/cassandrabuildinghope?refcode=wsilwebsite" %}
 
 ## Rani Esposito for Ward 5 in Aurora, IL
-![WSILDSA endorses Cassandra Echeverria for Ward 6 Alder in Aurora, ILL](assets/images/Rani_Blog.png)
-We are proud to endorse West Suburban IL Democratic Socialist of America member, Rani Esposito for the Ward 5 Alder seat in Aurora, Illinois.
+![WSILDSA endorses Cassandra Echeverria for Ward 6 Alder in Aurora, IL](/assets/images/Rani_Blog.png)
+We are proud to endorse West Suburban IL Democratic Socialist of America member Rani Esposito for the Ward 5 Alder seat in Aurora, Illinois.
 
-Rani has been a dedicated teacher, throwing herself into different volunteer groups in the community to integrate and support the same people she was teaching during the day, making sure Aurora could provide help. Leaving open ends is simply not her.
+Rani is a dedicated teacher, mother, and volunteer in the community, supporting working-class families
 
-We are excited to fight alongside Rani to help her achieve our overlapping goals of ending all ALPR contracts in Aurora, passing legislation to support sustainable and affordable housing, and stopping Corporate PACs and their money by banning them from donating to Aurora political races.
+We are excited to fight alongside Rani to help her achieve our overlapping goals of ending all ALPR contracts in Aurora, passing legislation to support sustainable and affordable housing, and banning corporate PACs from donating to Aurora political races.
 
-{% include comp-button.html text="Donate to Rani's Campaign" link="https://secure.actblue.com/donate/rani-esposito-1" %}
-
+{% include comp-button.html text="Donate to Rani's campaign here" link="https://secure.actblue.com/donate/rani-esposito-1?refcode=wsilwebsite" %}
 
 # Overview of the WSIL DSA Endorsement Process
 Our members democratically decide on campaigns we endorse in each election cycles.
