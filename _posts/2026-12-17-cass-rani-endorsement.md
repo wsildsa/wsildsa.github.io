@@ -24,7 +24,7 @@ We are excited to fight alongside Cassandra and help her achieve our overlapping
 ![WSILDSA endorses Cassandra Echeverria for Ward 6 Alder in Aurora, IL](/assets/images/Rani_Blog.png)
 We are proud to endorse West Suburban IL Democratic Socialists of America member Rani Esposito for the Ward 5 Alder seat in Aurora, Illinois.
 
-Rani is a dedicated teacher, mother, and volunteer in the community, supporting working-class families
+Rani is a dedicated teacher, mother, and volunteer in the community, supporting working-class families. She has spent her life listening to neighbors, rolling up her sleeves, and working alongside the people of Aurora. She’s running to represent Ward 5 because she believes real change starts at the local level, with open conversations, honest leadership, and a commitment to putting people over special interests.
 
 We are excited to fight alongside Rani to help her achieve our overlapping goals of ending all ALPR contracts in Aurora, passing legislation to support sustainable and affordable housing, and banning corporate PACs from donating to Aurora political races.
 
