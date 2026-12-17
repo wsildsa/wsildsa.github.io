@@ -6,25 +6,35 @@ description:
 
 # WSIL Endorsed Candidates
 
-## Ben McAdams for IL State Senate in the 24th District
-![WSIL DSA Endorses Ben McAdams for IL Senate in the 24th](assets/images/ben-endorsement.png)
-We are proud to endorse West Suburban IL Democratic Socialists of America member, Ben McAdams in the 24th district.
-
-Ben is a lifelong resident of Illinois and the Chicagoland area. Growing up in Lombard, Ben attended College of DuPage before transferring to Elmhurst University (then college) where he double majored in Finance and Economics. While in college Ben became involved with local activism and went on to become a community organizer after graduation. During the Covid-19 pandemic, Ben began law school at DePaul University’s College of Law. In law school he focused his studies on Public Interest Law, becoming a member of the school’s Society for Asylum and Immigration Law (SAIL), and earning an award for the highest grade in his Civil Rights Law class. While at DePaul Ben worked for several legal non-profit organizations including the National Immigrant Justice Center, and Citizen Advocacy Center.
-
-Ben believes in creating an Illinois where all residents can afford the basic necessities of life, such as healthcare and housing, without feeling economic anxiety. He believes in creating communities where everyone can live safe and fulfilling lives regardless of where they were born or where they come from.
-
-{% include comp-button.html text="Visit Ben's Site" link="https://www.mcadamsforil.com/" %}
-
 ## Guillermo Rodriguez for Alderman-At-Large in Aurora, IL
 ![WSILDSA endorses Guillermo Rodriguez for Alderman-At-Large in Aurora, IL](assets/images/Guillermo_Blog_Endorsement.png)
-We are proud to endorse West Suburban IL Democratic Socialist of America member, Guillermo Rodriguez for alderman-at-large in Aurora, Illinois.
+We are proud to endorse West Suburban IL Democratic Socialists of America member, Guillermo Rodriguez for alderman-at-large in Aurora, Illinois.
 
 Guillermo has been an active cadre member of the chapter for over a year. Guillermo has consistently demonstrated his excellent leadership skills and dedication to the working class.  And Guillermo can't be bought as he's committed to not taking any Corporate PAC, Shadow PAC, or Special Interest Money.
 
 We are excited to fight alongside Guillermo to achieve affordable sustainable housing, protections for our immigrant neighbors, and passing progressive tax revenues in the city of Aurora.
 
 {% include comp-button.html text="Visit Guillermo's Linktree" link="https://linktr.ee/Guillermoforaurora?utm_source=wsildsa_site" %}
+
+## Cassandra Echeverria for Ward 6 Alder in Aurora, IL
+![WSILDSA endorses Cassandra Echeverria for Ward 6 Alder in Aurora, IL](/assets/images/Cass_Blog.png)
+We are proud to endorse West Suburban IL Democratic Socialists of America member Cassandra Echeverria for the Ward 6 Alder seat in Aurora, Illinois.
+
+Cassandra is an active cadre member of the chapter, helping door-knock for previously endorsed candidates, involving herself heavily in building and executing our political strategy in Aurora, and proving herself a fighter and strong leader. Cassandra is a reliable advocate for all those in need in our communities.
+
+We are excited to fight alongside Cassandra and help her achieve our overlapping goals of ending all Flock/ALPR contracts, kicking ICE out of our communities, and passing a new ethics ordinance to keep dark money out of the City of Lights!
+
+{% include comp-button.html text="Donate to help elect Cass here" link="https://secure.actblue.com/donate/cassandrabuildinghope?refcode=wsilwebsite" %}
+
+## Rani Esposito for Ward 5 in Aurora, IL
+![WSILDSA endorses Cassandra Echeverria for Ward 6 Alder in Aurora, IL](/assets/images/Rani_Blog.png)
+We are proud to endorse West Suburban IL Democratic Socialists of America member Rani Esposito for the Ward 5 Alder seat in Aurora, Illinois.
+
+Rani is a dedicated teacher, mother, and volunteer in the community, supporting working-class families. She has spent her life listening to neighbors, rolling up her sleeves, and working alongside the people of Aurora. She’s running to represent Ward 5 because she believes real change starts at the local level, with open conversations, honest leadership, and a commitment to putting people over special interests.
+
+We are excited to fight alongside Rani to help her achieve our overlapping goals of ending all ALPR contracts in Aurora, passing legislation to support sustainable and affordable housing, and banning corporate PACs from donating to Aurora political races.
+
+{% include comp-button.html text="Donate to Rani's campaign here" link="https://secure.actblue.com/donate/rani-esposito-1?refcode=wsilwebsite" %}
 
 # Overview of the WSIL DSA Endorsement Process
 Our members democratically decide on campaigns we endorse in each election cycles.
